@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.models.plan import Plan
+from models.plan import Plan
 
 
 def get_active_plans(

@@ -1,7 +1,7 @@
-from app.SubscriptionService.repositories import plan
-from app.SubscriptionService.repositories import subscription
-from app.SubscriptionService.repositories import payment_method
-from app.SubscriptionService.repositories import payment_transaction
+from repositories import plan
+from repositories import subscription
+from repositories import payment_method
+from repositories import payment_transaction
 
 __all__ = [
     "plan",

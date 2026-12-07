@@ -6,7 +6,7 @@ from fastapi.security import (
     HTTPBearer
 )
 
-from app.SubscriptionService.core.security import decode_access_token
+from core.security import decode_access_token
 
 
 security = HTTPBearer()

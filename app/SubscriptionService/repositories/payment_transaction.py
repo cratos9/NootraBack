@@ -2,7 +2,7 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.models.payment_transaction import PaymentTransaction
+from models.payment_transaction import PaymentTransaction
 
 
 def get_all_by_user(

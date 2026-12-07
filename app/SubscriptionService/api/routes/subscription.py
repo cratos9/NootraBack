@@ -3,11 +3,11 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.api.dependencies.auth import get_current_user
-from app.SubscriptionService.database.session import get_db
-from app.SubscriptionService.services import subscription as subscription_service
+from api.dependencies.auth import get_current_user
+from database.session import get_db
+from services import subscription as subscription_service
 
-from app.SubscriptionService.schemas.subscription import (
+from schemas.subscription import (
     SubscriptionCreate,
     SubscriptionChangePlan,
     SubscriptionResponse

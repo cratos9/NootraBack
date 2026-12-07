@@ -4,12 +4,12 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.repositories import plan as plan_repository
-from app.SubscriptionService.repositories import subscription as subscription_repository
-from app.SubscriptionService.repositories import payment_method as payment_method_repository
-from app.SubscriptionService.repositories import payment_transaction as transaction_repository
+from repositories import plan as plan_repository
+from repositories import subscription as subscription_repository
+from repositories import payment_method as payment_method_repository
+from repositories import payment_transaction as transaction_repository
 
-from app.SubscriptionService.providers import MockPaymentProvider
+from providers import MockPaymentProvider
 
 
 def _add_one_month(value: datetime) -> datetime:

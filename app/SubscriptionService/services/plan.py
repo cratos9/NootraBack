@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.repositories import plan as plan_repository
+from repositories import plan as plan_repository
 
 
 def get_plans(

@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from decimal import Decimal
 
-from app.SubscriptionService.models.payment_method import PaymentMethod
+from models.payment_method import PaymentMethod
 
 
 @dataclass

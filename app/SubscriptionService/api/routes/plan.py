@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.database.session import get_db
-from app.SubscriptionService.services import plan as plan_service
+from database.session import get_db
+from services import plan as plan_service
 
-from app.SubscriptionService.schemas.plan import (
+from schemas.plan import (
     PlanCode,
     PlanCategory,
     PlanResponse

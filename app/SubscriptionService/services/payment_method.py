@@ -2,11 +2,11 @@ from uuid import UUID, uuid4
 
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.repositories import (
+from repositories import (
     payment_method as payment_method_repository
 )
 
-from app.SubscriptionService.schemas.payment_method import (
+from schemas.payment_method import (
     PaymentMethodCreate,
     PaymentMethodUpdate
 )

@@ -1,11 +1,11 @@
 from fastapi import FastAPI
 
-from app.SubscriptionService.core.config import settings
+from core.config import settings
 
-from app.SubscriptionService.api.routes.plan import router as plan_router
-from app.SubscriptionService.api.routes.subscription import router as subscription_router
-from app.SubscriptionService.api.routes.payment_method import router as payment_method_router
-from app.SubscriptionService.api.routes.payment_transaction import router as payment_transaction_router
+from api.routes.plan import router as plan_router
+from api.routes.subscription import router as subscription_router
+from api.routes.payment_method import router as payment_method_router
+from api.routes.payment_transaction import router as payment_transaction_router
 
 
 app = FastAPI(
