@@ -16,7 +16,7 @@ from sqlalchemy import (
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import Mapped, mapped_column
 
-from app.SubscriptionService.database.base import Base
+from database.base import Base
 
 
 class Plan(Base):

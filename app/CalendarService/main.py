@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from app.CalendarService.api.routes.event import router as event_router
-from app.CalendarService.core.config import settings
+from api.routes.event import router as event_router
+from core.config import settings
 
 
 app = FastAPI(

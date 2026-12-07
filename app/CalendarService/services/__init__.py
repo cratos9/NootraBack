@@ -1,4 +1,4 @@
-from app.CalendarService.services.event import (
+from services.event import (
     create_event,
     get_events,
     get_event,

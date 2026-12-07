@@ -1,20 +1,20 @@
-from app.SubscriptionService.schemas.plan import PlanResponse
+from schemas.plan import PlanResponse
 
-from app.SubscriptionService.schemas.subscription import (
+from schemas.subscription import (
     SubscriptionCreate,
     SubscriptionChangePlan,
     SubscriptionResponse,
     SubscriptionActionResponse,
 )
 
-from app.SubscriptionService.schemas.payment_method import (
+from schemas.payment_method import (
     PaymentMethodCreate,
     PaymentMethodUpdate,
     PaymentMethodResponse,
     PaymentMethodActionResponse,
 )
 
-from app.SubscriptionService.schemas.payment_transaction import (
+from schemas.payment_transaction import (
     PaymentTransactionResponse,
 )
 

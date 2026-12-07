@@ -3,7 +3,7 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.models.subscription import Subscription
+from models.subscription import Subscription
 
 
 def get_current_by_user(

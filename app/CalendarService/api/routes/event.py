@@ -4,16 +4,16 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 
-from app.CalendarService.api.dependencies.auth import get_current_user
-from app.CalendarService.database.session import get_db
-from app.CalendarService.schemas.event import (
+from api.dependencies.auth import get_current_user
+from database.session import get_db
+from schemas.event import (
     EventCreate,
     EventUpdate,
     EventResponse,
     EventStatus,
     EventPriority,
 )
-from app.CalendarService.services import event as event_service
+from services import event as event_service
 
 
 router = APIRouter(

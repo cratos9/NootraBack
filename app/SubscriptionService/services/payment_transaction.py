@@ -2,7 +2,7 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.repositories import (
+from repositories import (
     payment_transaction as transaction_repository,
     subscription as subscription_repository
 )

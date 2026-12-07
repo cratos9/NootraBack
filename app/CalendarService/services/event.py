@@ -3,9 +3,9 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.CalendarService.models.event import Event
-from app.CalendarService.repositories import event as event_repository
-from app.CalendarService.schemas.event import EventResponse
+from models.event import Event
+from repositories import event as event_repository
+from schemas.event import EventResponse
 
 
 def _get_event_status(event: Event) -> str:

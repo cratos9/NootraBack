@@ -2,25 +2,6 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "🐍 BookService",
-            "type": "shell",
-            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8002",
-            "options": {
-                "cwd": "${workspaceFolder}/app/BookService"
-            },
-            "isBackground": true,
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "dedicated",
-                "group": "FastApi"
-            },
-            "runOptions": {
-                "runOn": "folderOpen"
-            }
-        },
-        {
             "label": "🤖 AIService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8001",
@@ -33,7 +14,102 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiMiguel"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🐍 BookService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8002",
+            "options": {
+                "cwd": "${workspaceFolder}/app/BookService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApiMiguel"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " FastNotesService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8003",
+            "options": {
+                "cwd": "${workspaceFolder}/app/FastNotesService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApiRafael"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " CalendarService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8004",
+            "options": {
+                "cwd": "${workspaceFolder}/app/CalendarService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApiRafael"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " TaskService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8005",
+            "options": {
+                "cwd": "${workspaceFolder}/app/TaskService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApiRafael"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " SubscriptionService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8006",
+            "options": {
+                "cwd": "${workspaceFolder}/app/SubscriptionService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApiRafael"
             },
             "runOptions": {
                 "runOn": "folderOpen"

@@ -1,4 +1,4 @@
-from app.CalendarService.schemas.event import (
+from schemas.event import (
     EventCreate,
     EventUpdate,
     EventResponse,

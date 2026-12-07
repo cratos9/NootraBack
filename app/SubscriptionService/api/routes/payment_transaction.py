@@ -3,14 +3,14 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from app.SubscriptionService.api.dependencies.auth import get_current_user
-from app.SubscriptionService.database.session import get_db
+from api.dependencies.auth import get_current_user
+from database.session import get_db
 
-from app.SubscriptionService.services import (
+from services import (
     payment_transaction as transaction_service
 )
 
-from app.SubscriptionService.schemas.payment_transaction import (
+from schemas.payment_transaction import (
     PaymentTransactionResponse
 )
 

@@ -4,7 +4,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict
 
-from app.SubscriptionService.schemas.plan import PlanCode
+from schemas.plan import PlanCode
 
 
 SubscriptionStatus = Literal[

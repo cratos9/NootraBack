@@ -3,7 +3,7 @@ from uuid import UUID
 
 from sqlalchemy.orm import Session
 
-from app.CalendarService.models.event import Event
+from models.event import Event
 
 
 def create(db: Session, event_data: dict, user_id: UUID) -> Event:
