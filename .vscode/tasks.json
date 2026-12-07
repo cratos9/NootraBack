@@ -14,7 +14,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiMiguel"
             },
             "runOptions": {
                 "runOn": "folderOpen"
@@ -33,7 +33,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiMiguel"
             },
             "runOptions": {
                 "runOn": "folderOpen"
@@ -52,7 +52,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiRafael"
             },
             "runOptions": {
                 "runOn": "folderOpen"
@@ -71,7 +71,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiRafael"
             },
             "runOptions": {
                 "runOn": "folderOpen"
@@ -90,7 +90,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiRafael"
             },
             "runOptions": {
                 "runOn": "folderOpen"
@@ -109,7 +109,7 @@
                 "reveal": "always",
                 "focus": false,
                 "panel": "dedicated",
-                "group": "FastApi"
+                "group": "FastApiRafael"
             },
             "runOptions": {
                 "runOn": "folderOpen"
