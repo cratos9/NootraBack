@@ -1,7 +1,7 @@
 import jwt
 from jwt import PyJWTError
 
-from app.CalendarService.core.config import settings
+from core.config import settings
 
 
 def decode_access_token(token: str) -> dict:

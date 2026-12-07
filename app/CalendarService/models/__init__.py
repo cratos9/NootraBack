@@ -1,3 +1,3 @@
-from app.CalendarService.models.event import Event
+from models.event import Event
 
 __all__ = ["Event"]

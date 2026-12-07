@@ -2,6 +2,25 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "🤖 AIService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8001",
+            "options": {
+                "cwd": "${workspaceFolder}/app/IAService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApi"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
             "label": "🐍 BookService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8002",
@@ -21,11 +40,68 @@
             }
         },
         {
-            "label": "🤖 AIService",
+            "label": " FastNotesService",
             "type": "shell",
-            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8001",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8003",
             "options": {
-                "cwd": "${workspaceFolder}/app/IAService"
+                "cwd": "${workspaceFolder}/app/FastNotesService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApi"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " CalendarService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8004",
+            "options": {
+                "cwd": "${workspaceFolder}/app/CalendarService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApi"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " TaskService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8005",
+            "options": {
+                "cwd": "${workspaceFolder}/app/TaskService"
+            },
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "FastApi"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": " SubscriptionService",
+            "type": "shell",
+            "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8006",
+            "options": {
+                "cwd": "${workspaceFolder}/app/SubscriptionService"
             },
             "isBackground": true,
             "presentation": {
