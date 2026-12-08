@@ -1,3 +1,4 @@
+
 {
     "version": "2.0.0",
     "tasks": [
@@ -40,7 +41,7 @@
             }
         },
         {
-            "label": " FastNotesService",
+            "label": "📝 FastNotesService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8003",
             "options": {
@@ -59,7 +60,7 @@
             }
         },
         {
-            "label": " CalendarService",
+            "label": "📅 CalendarService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8004",
             "options": {
@@ -78,7 +79,7 @@
             }
         },
         {
-            "label": " TaskService",
+            "label": "✅ TaskService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8005",
             "options": {
@@ -97,7 +98,7 @@
             }
         },
         {
-            "label": " SubscriptionService",
+            "label": "💳 SubscriptionService",
             "type": "shell",
             "command": "source .venv/bin/activate && uvicorn main:app --reload --port 8006",
             "options": {
@@ -198,6 +199,134 @@
                 "focus": false,
                 "panel": "dedicated",
                 "group": "Git"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - AuthService",
+            "type": "shell",
+            "command": "sleep 15 && cloudflared tunnel --url http://localhost:5212",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - MensajeService",
+            "type": "shell",
+            "command": "sleep 25 && cloudflared tunnel --url http://localhost:5206",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - IAService",
+            "type": "shell",
+            "command": "sleep 35 && cloudflared tunnel --url http://localhost:8001",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - BookService",
+            "type": "shell",
+            "command": "sleep 45 && cloudflared tunnel --url http://localhost:8002",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - FastNotesService",
+            "type": "shell",
+            "command": "sleep 65 && cloudflared tunnel --url http://localhost:8003",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - CalendarService",
+            "type": "shell",
+            "command": "sleep 75 && cloudflared tunnel --url http://localhost:8004",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - TaskService",
+            "type": "shell",
+            "command": "sleep 85 && cloudflared tunnel --url http://localhost:8005",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "🌐 Tunnel - SubscriptionService",
+            "type": "shell",
+            "command": "sleep 95 && cloudflared tunnel --url http://localhost:8006",
+            "isBackground": true,
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "dedicated",
+                "group": "Tunnels"
             },
             "runOptions": {
                 "runOn": "folderOpen"
