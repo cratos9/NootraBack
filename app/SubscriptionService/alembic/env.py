@@ -4,11 +4,14 @@ from sqlalchemy import engine_from_config, pool
 
 from alembic import context
 
-from app.SubscriptionService.core.config import settings
-from app.SubscriptionService.database.base import Base
+from core.config import settings
+from database.base import Base
 
 # Register all SubscriptionService models
-from app.SubscriptionService import models
+from models.subscription import Subscription
+from models.plan import Plan
+from models.payment_method import PaymentMethod
+from models.payment_transaction import PaymentTransaction
 
 
 config = context.config
